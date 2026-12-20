@@ -1,0 +1,7 @@
+# فقط برای ساخت دوباره مدل و تست‌ها لازم است؛ برای باز کردن سایت هیچ نصبی لازم نیست.
+# با این نسخه‌ها تست شده: pandas 3.0، numpy 2.5، scikit-learn 1.9 (نسخه‌های دیگر را امتحان نکرده‌ایم)
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+pytest>=8        # اختیاری: python -m pytest tests -q
+playwright>=1.40 # اختیاری: tests/smoke.py (آزمون مرورگر)
